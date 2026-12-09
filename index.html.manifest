@@ -1,8 +1,8 @@
 file=index.html
-sha256=7f535522edc7951c8c601070984e14963f872871c5bfeca8a83db0a0f641b743
-bytes=282854
+sha256=cdc7fcaa9b735893164ee9d7866f3e999ede42016d6a525e264c7e7291cc218b
+bytes=284155
 test_mode=false
 prod_mint_count=1
 prod_treasury_count=1
 marker=
-generated=2026-12-03T11:00:15Z
+generated=2026-12-09T10:45:38Z
